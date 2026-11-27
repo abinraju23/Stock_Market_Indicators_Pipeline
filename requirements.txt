@@ -1,0 +1,8 @@
+# Pinned loosely: these are the versions the backtest layer was written against.
+pandas>=2.0,<3.0
+numpy>=1.26,<3.0
+yfinance>=0.2.40       # price ingestion only; imported lazily, tests run without it
+matplotlib>=3.8,<4.0   # equity curve PNG
+
+# Development
+pytest>=8.0

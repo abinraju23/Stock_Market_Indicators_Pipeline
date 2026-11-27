@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Cached price data: reproducible from the source, not worth versioning
+data_cache/
+
+# Generated results are committed deliberately (they are the deliverable),
+# except the raw CSV dumps
+backtest/results/*.csv
+
+# Jupyter
+.ipynb_checkpoints/
